@@ -2288,7 +2288,7 @@
         "website": "https://lightanchor.ai/",
         "ycpage": "https://www.ycombinator.com/companies/light-anchor",
         "batch": "F26",
-        "showlogobackground": true,
+        "showlogobackground": false,
         "primary_category": "E-Commerce",
         "secondary_category": null,
         "status": "active",
