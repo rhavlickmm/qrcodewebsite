@@ -2245,7 +2245,7 @@
         "batch": "F26",
         "showlogobackground": false,
         "primary_category": "AI",
-        "secondary_category": Fintech,
+        "secondary_category": "Fintech",
         "status": "active",
         "fund": "Fund II"
     },
