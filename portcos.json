@@ -2278,5 +2278,23 @@
         "secondary_category": null,
         "status": "active",
         "fund": "Fund II"
+    },
+    {
+        "id": 161,
+        "sortname": "Light Anchor",
+        "name": "Light Anchor",
+        "description": "Building the AI-native P&G",
+        "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3e90f1f997478761cc013525bd81b5fc23984166.png",
+        "website": "https://lightanchor.ai/",
+        "ycpage": "https://www.ycombinator.com/companies/light-anchor",
+        "batch": "F26",
+        "showlogobackground": true,
+        "primary_category": "E-Commerce",
+        "secondary_category": null,
+        "status": "active",
+        "fund": "Fund II"
     }
+
+
+    
 ]
