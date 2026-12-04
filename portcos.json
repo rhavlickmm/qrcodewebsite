@@ -2293,6 +2293,36 @@
         "secondary_category": null,
         "status": "active",
         "fund": "Fund II"
+    },
+    {
+        "id": 162,
+        "sortname": "Bayworks",
+        "name": "Bayworks",
+        "description": "Intelligence that keeps America’s vehicles running",
+        "logo": "https://bookface-images.s3.amazonaws.com/small_logos/55429f385c4236607558b3361f53a3e2676a6d8b.png",
+        "website": "https://bayworks.app/",
+        "ycpage": "https://www.ycombinator.com/companies/bayworks",
+        "batch": "F26",
+        "showlogobackground": false,
+        "primary_category": "Transportation",
+        "secondary_category": "Data Foundry",
+        "status": "active",
+        "fund": "Fund II"
+    },
+    {
+        "id": 163,
+        "sortname": "Super Powers Mobility",
+        "name": "Super Powers Mobility",
+        "description": "Defense compliant modular battery packs and power systems",
+        "logo": "https://bookface-images.s3.amazonaws.com/small_logos/55429f385c4236607558b3361f53a3e2676a6d8b.png",
+        "website": "https://www.spm.us/",
+        "ycpage": "https://www.ycombinator.com/companies/super-powers-mobility-spm",
+        "batch": "F26",
+        "showlogobackground": false,
+        "primary_category": "Transportation",
+        "secondary_category": null,
+        "status": "active",
+        "fund": "Fund II"
     }
 
 
