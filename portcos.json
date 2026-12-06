@@ -2323,6 +2323,21 @@
         "secondary_category": null,
         "status": "active",
         "fund": "Fund II"
+    },
+    {
+        "id": 164,
+        "sortname": "Jinko",
+        "name": "Jinko",
+        "description": "Travel Search & Booking Infrastructure for AI agents",
+        "logo": "https://bookface-images.s3.amazonaws.com/small_logos/94899e15d10f620110f9390e865fcdb324fbce08.png",
+        "website": "https://gojinko.com/",
+        "ycpage": "https://www.ycombinator.com/companies/jinko",
+        "batch": "F26",
+        "showlogobackground": false,
+        "primary_category": "Travel",
+        "secondary_category": "AI",
+        "status": "active",
+        "fund": "Fund II"
     }
 
 
