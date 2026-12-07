@@ -2338,6 +2338,21 @@
         "secondary_category": "AI",
         "status": "active",
         "fund": "Fund II"
+    },
+    {
+        "id": 165,
+        "sortname": "Gradon",
+        "name": "Gradon",
+        "description": "Legora for AEC (Architecture, Engineering, & Construction) firms",
+        "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7505a6a55a850d54a7b75a5750c0282f58f9001f.png",
+        "website": "https://heygradon.com/",
+        "ycpage": "https://www.ycombinator.com/companies/gradon",
+        "batch": "F26",
+        "showlogobackground": false,
+        "primary_category": "Construction",
+        "secondary_category": "AI",
+        "status": "active",
+        "fund": "Fund II"
     }
 
 
