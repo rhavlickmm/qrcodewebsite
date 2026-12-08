@@ -3,7 +3,7 @@
 		"batch": "F26",
 		"title": "Fall 2026",
 		"sortorder": 1,
-		"public": false
+		"public": true
 	},
 	{
 		"batch": "S26",
