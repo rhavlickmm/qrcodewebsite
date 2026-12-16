@@ -1,0 +1,29 @@
+[
+	{
+		"id": 1,
+		"title": "Multimodal Ventures | Opening Bell 12-07-26",
+		"video_provider": "wistia",
+		"video_id": "rbtjrhisnb",
+		"link": "https://cboe-1.wistia.com/s/om1ndb2b6e4hwec?wvideo=rbtjrhisnb",
+		"sortorder": 1,
+		"public": true
+	},
+	{
+		"id": 2,
+		"title": "Multimodal Ventures news page 1",
+		"image": "/News_Top.png",
+		"image_width": 1268,
+		"image_height": 1360,
+		"sortorder": 2,
+		"public": true
+	},
+	{
+		"id": 3,
+		"title": "Multimodal Ventures news page 2",
+		"image": "/News_Bottom.png",
+		"image_width": 1268,
+		"image_height": 1360,
+		"sortorder": 3,
+		"public": true
+	}
+]

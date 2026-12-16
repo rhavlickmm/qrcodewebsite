@@ -1,0 +1,68 @@
+[
+	{
+		"name": "GC AI",
+		"description": "The best AI for in house counsel",
+		"website": "https://getgc.ai/",
+		"ycpage": null,
+		"logo": "https://cdn.sanity.io/images/ls76i04z/prod/5f2e70982c42090959ca95be0cc7aa2f3b772da8-400x400.png",
+		"status": "active",
+		"showlogobackground": false,
+		"sortorder": 1,
+		"public": true
+	},
+	{
+		"name": "Sygaldry Technologies",
+		"description": "quantum-accelerated AI servers",
+		"website": "https://www.sygaldry.com/",
+		"ycpage": "https://www.ycombinator.com/companies/sygaldry-technologies",
+		"logo": "https://cdn.sanity.io/images/ls76i04z/prod/270fcaa39adaccc7181af7639d667a50a39af432-145x145.png",
+		"status": "active",
+		"showlogobackground": false,
+		"sortorder": 2,
+		"public": true
+	},
+	{
+		"name": "Ultra",
+		"description": "Robots to package billions of e-commerce orders in warehouses",
+		"website": "https://www.ultra.tech/",
+		"ycpage": "https://www.ycombinator.com/companies/ultra",
+		"logo": "https://cdn.sanity.io/images/ls76i04z/prod/9f8aa808be671786da4291ccd9f83fd20d707e7a-80x80.svg",
+		"status": "active",
+		"showlogobackground": false,
+		"sortorder": 3,
+		"public": true
+	},
+	{
+		"name": "Blaxel",
+		"description": "AWS for AI Agents",
+		"website": "https://blaxel.ai/",
+		"ycpage": "https://www.ycombinator.com/companies/blaxel",
+		"logo": "https://cdn.sanity.io/images/ls76i04z/prod/a9e66cdcf21cb94a720e1aeffb083d23bb86e225-150x150.png",
+		"status": "acquired",
+		"showlogobackground": false,
+		"sortorder": 4,
+		"public": true
+	},
+	{
+		"name": "Array Labs",
+		"description": "Advanced radar satellites",
+		"website": "https://www.arraylabs.io/",
+		"ycpage": "https://www.ycombinator.com/companies/array-labs",
+		"logo": "https://cdn.sanity.io/images/ls76i04z/prod/f9980eec20bf2cc36c2f4b998578c6302e0c1097-400x400.jpg",
+		"status": "active",
+		"showlogobackground": false,
+		"sortorder": 5,
+		"public": true
+	},
+	{
+		"name": "TaxGPT",
+		"description": "AI Co-Pilot for Accountants",
+		"website": "https://www.taxgpt.com/",
+		"ycpage": "https://www.ycombinator.com/companies/taxgpt",
+		"logo": "https://cdn.sanity.io/images/ls76i04z/prod/78f8734d4202186f8e15aad19f4f06b559162d44-80x80.svg",
+		"status": "active",
+		"showlogobackground": false,
+		"sortorder": 6,
+		"public": true
+	}
+]
